@@ -88,3 +88,16 @@ Net Movement = Purchases + Transfers In - Transfers Out
 | Assignments | ✅ Create/View | ✅ Create (own base) | ❌ |
 | Expenditures | ✅ Create/View | ✅ Create (own base) | ❌ |
 | Audit Logs | ✅ | ❌ | ❌ |
+
+## ☁️ Cloud Deployment Configuration
+
+### Backend (Render Web Service)
+- **Root Directory**: `backend`
+- **Build Command**: `npm install`
+- **Start Command**: `node server.js`
+
+### Frontend (Render Static Site)
+- **Root Directory**: `frontend`
+- **Build Command**: `npm install && npm run build`
+- **Publish Directory**: `dist`
+
