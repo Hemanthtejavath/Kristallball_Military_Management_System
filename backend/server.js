@@ -21,8 +21,10 @@ const PORT = process.env.PORT || 5000;
 
 // Core Middlewares
 app.use(helmet());
+
+// Dynamic CORS configuration for production & local dev
 app.use(cors({
-  origin: process.env.CORS_ORIGIN || 'http://localhost:5173',
+  origin: true, // Allow requesting origins dynamically
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization'],
